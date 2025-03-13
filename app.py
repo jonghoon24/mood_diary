@@ -28,6 +28,18 @@ def save_data(filename, data):
     except Exception as e:
         print(e)
 
+def calc_average_total_score(items):
+    total_score_sum = 0
+    for item in items:
+        total_score_sum += item["total_score"]
+    return round(total_score_sum / len(items), 2)
+
+def calc_char_count(items):
+    char_count = 0
+    for item in items:
+        char_count += len(item["content"])
+    return char_count
+
 def calc_keyword_count(items):
     keyword_count = {}
     for item in items:
@@ -210,6 +222,22 @@ with st.sidebar:
         st.info("작성한 일기가 없어요. 일기를 써 보세요!")
     else:
         st.info(message)
+
+st.text(f"최근 일기 통계")
+
+col11, col12, col13 = st.columns(3)
+
+with col11:
+    average_total_score = calc_average_total_score(items)
+    st.metric("평균 감정 점수", f"{average_total_score}점", border=True)
+
+with col12:
+    item_count = len(items)
+    st.metric("작성한 일기 수", f"{item_count}개", border=True)
+
+with col13:
+    char_count = calc_char_count(items)
+    st.metric("작성한 글자 수", f"{char_count}자", border=True)
 
 st.text("내 감정 변화")
 total_scores = []
