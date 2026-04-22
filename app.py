@@ -82,21 +82,18 @@ data = load_data(DATA_FILENAME)
 st.title("감정 일기 ✍️")
 st.caption("오늘 하루를 적어 보세요. AI가 감정을 살펴보고 다정한 한마디를 건네 드려요.")
 
-with st.form("diary_form"):
-    selected_date = st.date_input("일기 날짜")
-    date_str = selected_date.strftime("%Y-%m-%d")
-    selected_entry = data.get(date_str, {})
-    default_content = selected_entry.get("content", "")
-    content = st.text_area(
-        "오늘의 이야기",
-        default_content,
-        height=220,
-        placeholder="오늘 있었던 일, 기분, 떠오른 생각을 편하게 적어 보세요.",
-    )
-    clicked = st.form_submit_button(
-        "오늘의 감정 알아보기",
-      
-    )
+selected_date = st.date_input("일기 날짜")
+date_str = selected_date.strftime("%Y-%m-%d")
+selected_entry = data.get(date_str, {})
+default_content = selected_entry.get("content", "")
+
+content = st.text_area(
+    "오늘의 이야기",
+    value=default_content,
+    height=220,
+    placeholder="오늘 있었던 일, 기분, 떠오른 생각을 편하게 적어 보세요.",
+)
+clicked = st.button("오늘의 감정 알아보기")
 
 if clicked:
     analyzed = analyze_diary(content)
