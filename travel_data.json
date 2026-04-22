@@ -423,59 +423,63 @@
         "duration": 6,
         "styles": [
             "맛집",
-            "문화/역사"
+            "사진 스팟",
+            "자연"
         ],
         "request": "",
         "guide": {
-            "destination_summary": "런던은 ‘역사·문화의 밀도’와 ‘식도락의 다양성’이 동시에 강한 도시예요. 박물관과 왕실·산업유산 같은 클래식한 볼거리도 탄탄하지만, 최근 평가는 모던 코리안·그릭·우크라이나·비건 파인 다이닝까지 폭이 넓어서, 6박 7일이면 중심부의 명소와 동네형 맛집을 균형 있게 즐기기 좋습니다. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
-            "best_season": "1월은 런던의 가장 추운 시기라 야외 관광은 짧게, 실내 문화/식사 비중을 높이는 구성이 잘 맞아요. 다만 겨울 특유의 맑은 날과 비·바람이 섞여 변덕이 있어, ‘도보+실내’ 동선을 섞으면 만족도가 높습니다. ([weather.metoffice.gov.uk](https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/your-home/gardening/5-gardening-tips-for-january?utm_source=openai))",
+            "destination_summary": "런던은 클래식한 랜드마크와 골목길 감성이 공존하는 도시라서, 잘 알려진 명소만 찍고 끝내기보다 동네별로 ‘먹고-걷고-찍는’ 흐름으로 즐기기 좋아요. 1월은 차갑고 습한 편이라 실내 맛집, 뮤지엄, 강변 산책, 공원·정원 같은 자연 스팟을 섞어 가면 만족도가 높습니다. ([timeout.com](https://www.timeout.com/london/things-to-do/best-london-things-to-do-2025?utm_source=openai))",
+            "best_season": "사진과 산책까지 함께 즐기려면 5-6월, 9-10월이 가장 무난하고, 1월은 한산한 편이라 맛집과 실내 콘텐츠 위주 여행에 잘 맞아요. 다만 겨울의 런던은 해가 짧고 바람·비 체감이 있어 동선 압축이 중요합니다. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc?utm_source=openai))",
             "weather": {
-                "climate_summary": "런던은 서안해양성 기후로 겨울이 온화한 편이지만 흐림, 비, 바람이 잦고 일교차가 크지 않은 편이에요. 1월은 체감상 습하고 쌀쌀해서, 장시간 실외보다 지역별로 짧게 옮겨 다니는 여행이 효율적입니다. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsveqyg?utm_source=openai))",
-                "expected_conditions": "1월 평년 기준으로 낮 기온은 대체로 한 자릿수 중반, 아침·밤은 0도 안팎으로 내려가며 비 오는 날이 꽤 있습니다. 때때로 한파나 눈도 가능하니, 우산만 믿기보다 방수·방풍 준비가 중요해요. ([weather.metoffice.gov.uk](https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/your-home/gardening/5-gardening-tips-for-january?utm_source=openai))",
+                "climate_summary": "런던은 전형적인 해양성 기후라 겨울에도 혹독한 한파보다는 서늘하고 흐린 날이 자주 이어지고, 날씨 변동이 잦아요. 비는 ‘강하게 한 번’보다 ‘자주 조금씩’ 오는 편이라 겉옷과 방수 대책이 중요합니다. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc?utm_source=openai))",
+                "expected_conditions": "1월의 런던은 대체로 0도 안팎의 아침·밤과 한 자릿수 초반의 낮 기온이 이어지고, 흐림·이슬비·바람이 섞이는 날이 많아요. 눈보다는 비와 젖은 보도, 그리고 체감온도 하락을 더 신경 쓰는 편이 좋습니다. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc?utm_source=openai))",
+                "avg_temp_high_c": 7,
+                "avg_temp_low_c": 1,
+                "rainy_days_per_month": 13,
                 "packing_tips": [
-                    "방수되는 외투와 접이식 우산",
-                    "보온 이너, 목도리, 장갑 같은 레이어드 아이템",
-                    "미끄럼 덜한 방수 신발",
-                    "실내 관람이 많으니 휴대용 보조배터리",
-                    "갑작스러운 비/바람에 대비한 작은 백팩 커버"
+                    "방수되는 아우터와 접이식 우산은 거의 필수예요. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc?utm_source=openai))",
+                    "얇은 이너+니트+코트처럼 레이어드가 좋아요. 실내외 온도 차가 꽤 납니다. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc?utm_source=openai))",
+                    "미끄러운 보도를 생각해 밑창이 덜 미끄러운 신발을 추천해요. ([en.wikipedia.org](https://en.wikipedia.org/wiki/Climate_of_London?utm_source=openai))",
+                    "해가 짧으니 야외 사진은 오전~이른 오후에 몰아두는 게 좋아요. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc?utm_source=openai))",
+                    "강변 산책이나 공원 일정은 바람을 고려해 여유 있게 잡는 게 좋습니다. ([metoffice.gov.uk](https://www.metoffice.gov.uk/blog/2026/met-office-weather-records-for-january?utm_source=openai))"
                 ]
             },
             "budget": {
-                "accommodation_per_night": "18-45만원 (중가 호텔/부티크 기준)",
-                "meal_per_day": "5-15만원 (카페·펍·캐주얼 식사 포함)",
-                "transportation": "2-5만원 (오이스터/컨택리스 중심, 이동 많을 경우 증가)",
-                "attractions": "3-12만원 (무료 박물관 위주면 더 절감 가능)",
-                "total_range": "120-260만원",
-                "notes": "시즌/환율/개인 소비에 따라 달라질 수 있으니 참고용입니다. 2026년 4월 기준 환율은 대략 1 GBP ≈ 2,000 KRW 안팎으로 보아도 무리가 크지 않지만, 실제 결제 시점 환율과 카드 수수료에 따라 체감 비용은 달라질 수 있어요. ([wise.com](https://wise.com/us/currency-converter/gbp-to-krw-rate?utm_source=openai))"
+                "accommodation_per_night": "18-45만원",
+                "meal_per_day": "6-15만원",
+                "transportation": "1-3만원",
+                "attractions": "2-8만원",
+                "total_range": "158-511만원",
+                "notes": "1인 기준, 6박 7일 참고 범위예요. 시즌/환율/개인 소비에 따라 달라질 수 있으니 참고용으로 봐 주세요. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc?utm_source=openai))"
             },
             "neighborhoods": [
                 {
-                    "name": "코번트 가든·스트랜드",
-                    "vibe": "도심 한가운데서 공연, 박물관, 식사, 도보 이동이 모두 쉬운 가장 ‘처음 런던’에 어울리는 지역",
+                    "name": "킹스 크로스 · 블룸즈버리",
+                    "vibe": "기차역 접근성이 좋고, 도보로 갈 만한 카페·서점·미술관이 촘촘한 편이에요. 너무 관광지처럼 번잡하지 않으면서도 첫 방문자에게 편합니다. ([timeout.com](https://www.timeout.com/london/things-to-do/secret-wonders-of-london-to-seek-out-on-your-next-walk?utm_source=openai))",
                     "good_for": [
-                        "처음 방문",
-                        "도보 동선 선호",
-                        "뮤지엄·극장·식당을 한 번에 묶고 싶은 여행자"
+                        "첫 방문자",
+                        "대중교통 편의",
+                        "카페 투어"
+                    ],
+                    "price_level": "중가"
+                },
+                {
+                    "name": "사우스 뱅크 · 워털루",
+                    "vibe": "강변 산책과 뮤지엄, 야경을 한 번에 묶기 좋은 동네예요. 낮에는 활기차고 밤에는 뷰가 좋아서 일정 소화력이 높습니다. ([timeout.com](https://www.timeout.com/london/things-to-do/best-london-things-to-do-2025?utm_source=openai))",
+                    "good_for": [
+                        "야경 스팟",
+                        "뮤지엄 동선",
+                        "도보 여행"
                     ],
                     "price_level": "고가"
                 },
                 {
-                    "name": "소호·피카딜리",
-                    "vibe": "밤까지 활기 있고 맛집·바·극장이 밀집해 있는 런던의 엔터테인먼트 중심지",
+                    "name": "해머스미스 · 켄싱턴 서쪽",
+                    "vibe": "조용한 주거지 느낌이 있고, 공원·정원·뮤지엄 접근이 좋아요. 런던 중심의 소음에서 조금 벗어나고 싶은 분께 잘 맞습니다. ([timeout.com](https://www.timeout.com/london/news/london-is-officially-one-of-the-best-cities-in-the-world-for-green-spaces-052825?utm_source=openai))",
                     "good_for": [
-                        "먹는 즐거움이 우선인 여행자",
-                        "저녁 외출이 잦은 일정",
-                        "대중교통 접근성을 중시하는 경우"
-                    ],
-                    "price_level": "고가"
-                },
-                {
-                    "name": "사우스뱅크·뱅크사이드",
-                    "vibe": "템스강 산책, 현대미술, 공연장, 시장이 가까운 문화 친화형 지역",
-                    "good_for": [
-                        "문화/역사+강변 산책",
-                        "낮과 밤의 분위기 차이를 즐기는 여행자",
-                        "가벼운 도보 일정"
+                        "자연 선호",
+                        "여유로운 숙박",
+                        "재방문 여행자"
                     ],
                     "price_level": "중가"
                 }
@@ -483,190 +487,445 @@
             "restaurants": [
                 {
                     "name": "Miga",
-                    "category": "현대 코리안",
-                    "description": "햄스테드가 아니라 해크니 쪽에서 강한 존재감을 보이는 현대 한식 레스토랑으로, Time Out 2025에서 런던 1위로 꼽혔어요.",
-                    "why_recommended": "맛집 비중이 큰 여행에 딱 맞고, 익숙한 한식의 틀을 유지하면서도 런던다운 세련된 해석을 보여줘서 ‘여행지에서 꼭 한 끼 기억에 남는 식사’를 만들기 좋습니다. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
+                    "category": "한식",
+                    "tagline": "Hackney에 있는 현대적인 코리안 레스토랑으로, Time Out 2025에서 런던 최고 식당 1위에 오른 곳이에요. 강렬한 맛과 세련된 플레이팅 모두 잡아서 ‘요즘 런던 맛집’의 느낌을 가장 잘 보여줍니다. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
                     "tips": [
-                        "예약이 있으면 가장 좋고, 없으면 런치 워크인 시도가 상대적으로 낫습니다.",
-                        "주말 저녁은 경쟁이 치열한 편이라 일정 초반에 잡는 편이 좋아요.",
-                        "해크니/쇼디치 동선과 묶으면 이동이 효율적입니다."
+                        "인기가 매우 높아서 예약이 유리해요. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
+                        "예약이 없으면 점심 시간대 워크인이 상대적으로 나을 수 있어요. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
+                        "해크니 쪽 일정과 묶으면 동선이 자연스럽습니다. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))"
                     ]
                 },
                 {
-                    "name": "Oma",
-                    "category": "그릭/지중해식",
-                    "description": "버러 마켓에 있는 그릭 계열 레스토랑으로, Time Out 2025에서 런던 2위를 차지했어요.",
-                    "why_recommended": "시장 구경과 식사를 한 번에 묶기 좋고, 문화 산책과 미식이 함께 있는 여행 스타일에 잘 맞습니다. 분위기가 너무 격식적이지만은 않아 1월에도 부담 없이 넣기 좋아요. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
+                    "name": "OMA",
+                    "category": "그리스/지중해",
+                    "tagline": "Borough Market 근처에서 가장 화제성이 큰 곳 중 하나로, Time Out 2025 상위권과 MICHELIN 2025 언급이 함께 나온 식당이에요. 시장 구경과 함께 들르기 좋아 여행 만족도가 높습니다. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
                     "tips": [
-                        "버러 마켓이 붐비는 시간대와 겹치면 대기 가능성이 큽니다.",
-                        "점심 또는 이른 저녁으로 잡으면 일정이 훨씬 수월해요.",
-                        "런던브리지·사우스뱅크 코스와 함께 묶기 좋습니다."
+                        "점심이나 이른 저녁 타임이 비교적 수월해요. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
+                        "Borough Market과 같은 날 묶으면 좋습니다. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
+                        "메뉴를 여러 개 나눠 먹는 스타일이 잘 맞아요. ([guide.michelin.com](https://guide.michelin.com/us/en/article/michelin-guide-ceremony/every-michelin-star-restaurant-in-london-full-list?utm_source=openai))"
                     ]
                 },
                 {
                     "name": "Plates",
                     "category": "비건 파인 다이닝",
-                    "description": "런던에서 주목받는 비건 고급 레스토랑으로, Time Out 2025에서 상위권에 들었고 Michelin에서도 큰 주목을 받았어요.",
-                    "why_recommended": "채식 여부와 상관없이 ‘런던의 현재 식문화’를 체감하기 좋은 곳이라, 문화적인 호기심이 있는 여행자에게 특히 잘 맞습니다. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
+                    "tagline": "런던의 비건 다이닝을 대표하는 곳으로, Time Out 2025에서 상위권에 올랐고 MICHELIN 스타 맥락에서도 자주 언급돼요. 채식 여행자뿐 아니라 ‘창의적인 코스 요리’를 찾는 분에게도 잘 맞습니다. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
                     "tips": [
-                        "비건 코스라 식사 시간이 길 수 있으니 여유 있는 날에 두세요.",
-                        "기념일 느낌의 저녁에 어울립니다.",
-                        "예약은 가능한 한 미리 하는 편이 안전해요."
+                        "코스 스타일이라 여유 있는 시간대에 예약하는 게 좋아요. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
+                        "저녁보다 주중 점심이 비교적 접근성이 좋을 수 있어요. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
+                        "특별한 날 한 끼로 넣기 좋습니다. ([guide.michelin.com](https://guide.michelin.com/us/en/article/michelin-guide-ceremony/every-michelin-star-restaurant-in-london-full-list?utm_source=openai))"
                     ]
                 },
                 {
                     "name": "The Ledbury",
-                    "category": "파인 다이닝",
-                    "description": "노팅힐의 대표급 레스토랑으로, 2026년 하드런스 랭킹에서도 런던 최고급 레스토랑 중 최상위권으로 평가받았어요.",
-                    "why_recommended": "미식 자체를 여행의 큰 목표로 두는 경우 만족도가 높고, 노팅힐 산책과도 잘 맞습니다. 역사·문화 여행에 ‘하루 정도는 제대로 된 식사’를 더하고 싶을 때 좋은 카드예요. ([timeout.com](https://www.timeout.com/london/news/38-london-restaurants-have-been-named-the-best-in-the-uk-in-a-prestigious-new-list-and-this-one-ranks-highest-120525?utm_source=openai))",
+                    "category": "모던 유러피안",
+                    "tagline": "Notting Hill의 대표 파인다이닝으로, 2026 Harden’s에서 런던 최상위권으로 다시 주목받았어요. 분위기, 서비스, 완성도 모두 안정적이라 ‘한 끼 제대로’의 상징 같은 곳입니다. ([timeout.com](https://www.timeout.com/london/news/38-london-restaurants-have-been-named-the-best-in-the-uk-in-a-prestigious-new-list-and-this-one-ranks-highest-120525?utm_source=openai))",
                     "tips": [
-                        "저녁 예약 경쟁이 높습니다.",
-                        "노팅힐·켄싱턴 동선과 함께 묶으면 이동이 자연스러워요.",
-                        "분위기상 복장도 너무 캐주얼보다는 단정한 편이 좋습니다."
+                        "기념일이나 여행의 하이라이트 끼니로 잘 어울려요. ([timeout.com](https://www.timeout.com/london/news/38-london-restaurants-have-been-named-the-best-in-the-uk-in-a-prestigious-new-list-and-this-one-ranks-highest-120525?utm_source=openai))",
+                        "가격대가 높은 편이라 미리 예산을 잡는 게 좋아요. ([timeout.com](https://www.timeout.com/london/news/38-london-restaurants-have-been-named-the-best-in-the-uk-in-a-prestigious-new-list-and-this-one-ranks-highest-120525?utm_source=openai))",
+                        "노팅힐 산책과 함께 묶기 좋습니다. ([timeout.com](https://www.timeout.com/london/news/38-london-restaurants-have-been-named-the-best-in-the-uk-in-a-prestigious-new-list-and-this-one-ranks-highest-120525?utm_source=openai))"
                     ]
                 }
             ],
             "attractions": [
                 {
-                    "name": "British Museum",
-                    "category": "대형 박물관",
-                    "description": "2백만 년에 걸친 인류사를 아우르는 컬렉션으로, 런던 역사·문화 여행의 기본축 같은 곳입니다.",
-                    "why_recommended": "문화/역사 취향이라면 거의 필수 코스예요. 비 오는 1월에도 하루를 충분히 채울 수 있고, 무료 입장이라는 점도 장점입니다. ([visitlondon.com](https://www.visitlondon.com/things-to-do/place/285709-british-museum?utm_source=openai))",
+                    "name": "Kew Gardens",
+                    "category": "정원/자연",
+                    "tagline": "런던에서 자연을 가장 풍성하게 즐길 수 있는 곳 중 하나예요. 겨울에도 실내 온실과 넓은 정원을 함께 볼 수 있어 1월 일정에 특히 잘 맞습니다. ([timeout.com](https://www.timeout.com/london/news/london-is-officially-one-of-the-best-cities-in-the-world-for-green-spaces-052825?utm_source=openai))",
                     "tips": [
-                        "오전 일찍 가면 훨씬 덜 붐빕니다.",
-                        "전부 보려 하지 말고 관심 섹션만 압축하는 것이 좋아요.",
-                        "주변 블룸즈버리 산책과 같이 묶기 좋습니다."
+                        "오전 일찍 가면 한적하고 사진이 좋아요. ([timeout.com](https://www.timeout.com/london/things-to-do/londons-major-parks?utm_source=openai))",
+                        "실내외를 모두 보려면 시간 여유를 넉넉히 잡는 게 좋아요. ([timeout.com](https://www.timeout.com/london/things-to-do/londons-major-parks?utm_source=openai))",
+                        "날씨가 흐려도 온실 덕분에 만족도가 높습니다. ([timeout.com](https://www.timeout.com/london/news/london-is-officially-one-of-the-best-cities-in-the-world-for-green-spaces-052825?utm_source=openai))"
+                    ]
+                },
+                {
+                    "name": "Regent's Canal · Little Venice",
+                    "category": "산책/사진 스팟",
+                    "tagline": "물가를 따라 걷는 맛이 좋고, 런던 특유의 조용한 사진을 찍기 좋은 코스예요. 관광 명소를 과하게 소비하지 않으면서도 ‘런던 같음’이 살아 있습니다. ([timeout.com](https://www.timeout.com/london/things-to-do/the-most-instagrammable-places-in-london?utm_source=openai))",
+                    "tips": [
+                        "해가 있을 때 걷는 편이 사진이 잘 나와요. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc?utm_source=openai))",
+                        "비 온 뒤엔 길이 미끄러울 수 있어 신발을 신경 쓰세요. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc?utm_source=openai))",
+                        "근처 카페와 묶어 반나절 코스로 좋습니다. ([timeout.com](https://www.timeout.com/london/things-to-do/the-most-instagrammable-places-in-london?utm_source=openai))"
                     ]
                 },
                 {
                     "name": "Tate Modern",
-                    "category": "현대미술관",
-                    "description": "템스강 남쪽에 있는 런던 대표 현대미술관으로, 전시와 강변 풍경을 함께 즐길 수 있습니다.",
-                    "why_recommended": "역사만이 아니라 현재의 문화 감각까지 보고 싶은 여행자에게 잘 맞고, 사우스뱅크 동선과 연결하기 좋아요. 2026년에도 대형 전시가 이어져 문화 비중이 큰 일정에 특히 적합합니다. ([visitlondon.com](https://www.visitlondon.com/blog/frida-kahlo-tate-modern?utm_source=openai))",
+                    "category": "미술관",
+                    "tagline": "날씨가 애매한 1월에 가장 안정적으로 끼워 넣기 좋은 대형 뮤지엄이에요. 강변 산책과 이어서 움직이기 좋아 사진·문화·도보 여행을 한 번에 엮을 수 있습니다. ([timeout.com](https://www.timeout.com/london/things-to-do/best-london-things-to-do-2025?utm_source=openai))",
                     "tips": [
-                        "블랙프라이어즈/사우스워크/세인트폴 쪽과 연결하면 효율적입니다.",
-                        "전시가 있는 날은 예약 여부를 먼저 확인하세요.",
-                        "해질 무렵 강변 풍경이 좋습니다."
+                        "사우스 뱅크 산책과 함께 묶으면 동선이 좋아요. ([timeout.com](https://www.timeout.com/london/things-to-do/best-london-things-to-do-2025?utm_source=openai))",
+                        "주말보다 평일 낮이 덜 붐벼요. ([timeout.com](https://www.timeout.com/london/things-to-do/best-london-things-to-do-2025?utm_source=openai))",
+                        "강변 야경까지 보고 나오면 만족도가 높습니다. ([timeout.com](https://www.timeout.com/london/things-to-do/the-most-instagrammable-places-in-london?utm_source=openai))"
                     ]
                 },
                 {
-                    "name": "Tower of London",
-                    "category": "왕실·요새 유산",
-                    "description": "런던의 상징적인 중세 유산으로, 왕실·권력·감옥·보물의 역사를 한 번에 읽을 수 있는 곳입니다.",
-                    "why_recommended": "런던의 ‘역사적 무게감’을 가장 직접적으로 느낄 수 있어 문화/역사 취향과 매우 잘 맞습니다. 사진보다 현장 체감이 큰 장소예요. ([visitlondon.com](https://www.visitlondon.com/things-to-do/place/22249-hm-tower-of-london?utm_source=openai))",
+                    "name": "Primrose Hill",
+                    "category": "전망/공원",
+                    "tagline": "런던 스카이라인을 깔끔하게 보기 좋은 언덕 공원으로, 사진 찍는 여행자들에게 꾸준히 사랑받아요. 공원 자체가 과하게 크지 않아 짧게 들러도 성취감이 큽니다. ([timeout.com](https://www.timeout.com/london/things-to-do/the-most-instagrammable-places-in-london?utm_source=openai))",
                     "tips": [
-                        "오픈 직후나 늦은 오후가 비교적 쾌적합니다.",
-                        "타워브리지와 묶어 하루 코스로 만들기 좋습니다.",
-                        "실내·야외가 섞이니 날씨 대비를 하세요."
-                    ]
-                },
-                {
-                    "name": "Greenwich",
-                    "category": "강변 역사 지구",
-                    "description": "유네스코 세계유산급 풍경과 해양사, 공원, 시장이 한데 모인 동네로 템스강과 함께 즐기기 좋습니다.",
-                    "why_recommended": "중심부 관광과는 또 다른 런던의 결을 보여줘서, 재방문 감성이나 여유 있는 문화 여행에 잘 어울립니다. 시장, 전망, 해양사까지 조합이 좋아 하루를 꽉 채우기 쉽습니다. ([visitlondon.com](https://www.visitlondon.com/fr/que-faire-a-londres/london-areas/greenwich?utm_source=openai))",
-                    "tips": [
-                        "배로 들어가면 이동 자체가 관광이 됩니다.",
-                        "Royal Observatory 쪽은 공원 도보가 포함되니 신발이 중요해요.",
-                        "시장과 공원, 박물관을 반나절씩 나눠 보아도 좋습니다."
+                        "해질 무렵이 가장 예쁘지만, 1월엔 일찍 지는 점을 고려하세요. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc?utm_source=openai))",
+                        "바람이 센 편이라 체감온도 대비를 해야 해요. ([metoffice.gov.uk](https://www.metoffice.gov.uk/blog/2026/met-office-weather-records-for-january?utm_source=openai))",
+                        "캠든이나 리젠트 파크와 함께 묶기 좋습니다. ([timeout.com](https://www.timeout.com/london/things-to-do/londons-major-parks?utm_source=openai))"
                     ]
                 }
             ],
             "hidden_gems": [
                 {
-                    "name": "Sir John Soane's Museum",
-                    "category": "개성 강한 건축·박물관",
-                    "description": "소장품과 공간 연출이 독특한, 런던에서도 손꼽히는 ‘이상하지만 매력적인’ 공간입니다.",
-                    "why_recommended": "유명 박물관과는 결이 달라서, 문화 마니아나 재방문 여행자에게 특히 강하게 남습니다. 규모가 작아도 밀도가 높아 ‘조용히 오래 기억되는 장소’예요. ([visitlondon.com](https://www.visitlondon.com/things-to-do/place/282088-sir-john-soanes-museum?utm_source=openai))",
+                    "name": "Embankment Gardens",
+                    "category": "도심 정원",
+                    "tagline": "Reddit에서 ‘과소평가된 곳’으로 자주 언급되는 도심 속 정원으로, 의외로 조용하고 사진이 잘 나오는 편이에요. 관광객 밀도 높은 핵심 스팟 사이에서 숨 고르기 좋습니다. ([reddit.com](https://www.reddit.com/r/london/comments/1sjo0i2/embankment_gardens/?utm_source=openai))",
                     "tips": [
-                        "티켓이 무료지만 타임드 입장이 필요합니다.",
-                        "오전이나 한산한 평일이 좋습니다.",
-                        "브리티시 뮤지엄과 같은 날 묶으면 대비가 재미있어요."
+                        "주변 강변 산책 동선에 자연스럽게 넣기 좋아요. ([reddit.com](https://www.reddit.com/r/london/comments/1sjo0i2/embankment_gardens/?utm_source=openai))",
+                        "짧게 들러도 되는 곳이라 일정 중간 휴식용으로 좋습니다. ([reddit.com](https://www.reddit.com/r/london/comments/1sjo0i2/embankment_gardens/?utm_source=openai))",
+                        "아침이나 평일 낮이 가장 한산해요. ([reddit.com](https://www.reddit.com/r/london/comments/1sjo0i2/embankment_gardens/?utm_source=openai))"
                     ]
                 },
                 {
-                    "name": "Postman's Park",
-                    "category": "도심 속 조용한 공원",
-                    "description": "시티 오브 런던 한복판에 있는 작은 공원으로, 직장인들이 점심시간에 찾는 조용한 쉼터입니다.",
-                    "why_recommended": "인파 많은 명소 사이에서 잠깐 숨 돌리기 좋고, 런던의 ‘생활감 있는 중심부’를 느끼게 해줍니다. 현지인 감각의 숨은 장소로 넣기 좋습니다. ([visitlondon.com](https://www.visitlondon.com/things-to-do/place/3696170-postmans-park?utm_source=openai))",
+                    "name": "New River Path",
+                    "category": "산책로",
+                    "tagline": "Time Out가 비밀스러운 런던 산책 코스로 소개한 곳으로, 현지 감성이 진한 조용한 워킹 스팟이에요. 유명 관광지보다 ‘살아 있는 도시’를 보고 싶은 여행자에게 잘 맞습니다. ([timeout.com](https://www.timeout.com/london/things-to-do/secret-wonders-of-london-to-seek-out-on-your-next-walk?utm_source=openai))",
                     "tips": [
-                        "짧게 들르는 곳이라면 20~30분이면 충분합니다.",
-                        "점심시간에는 현지 직장인으로 조금 붐빌 수 있어요.",
-                        "뱅크·세인트폴·바비칸 동선 사이에 끼우기 좋습니다."
+                        "구간별로 잘라 걷기 좋아서 전부 완주할 필요는 없어요. ([timeout.com](https://www.timeout.com/london/things-to-do/secret-wonders-of-london-to-seek-out-on-your-next-walk?utm_source=openai))",
+                        "지도 앱으로 구간 확인 후 가면 덜 헤매요. ([timeout.com](https://www.timeout.com/london/things-to-do/secret-wonders-of-london-to-seek-out-on-your-next-walk?utm_source=openai))",
+                        "산책 후 근처 동네 카페를 붙이면 완성도가 높습니다. ([timeout.com](https://www.timeout.com/london/things-to-do/secret-wonders-of-london-to-seek-out-on-your-next-walk?utm_source=openai))"
                     ]
                 },
                 {
-                    "name": "Kyoto Garden, Holland Park",
-                    "category": "정원",
-                    "description": "도심 속 일본식 정원으로, 폭포와 연못, 여유로운 분위기가 인상적인 곳입니다.",
-                    "why_recommended": "1월의 런던에서 ‘조용한 미감’이 필요할 때 좋은 선택이고, 문화·역사 여행 사이에 휴식 포인트로도 훌륭합니다. 방문자들 사이에서 실제로 자주 언급되는 편이에요. ([visitlondon.com](https://www.visitlondon.com/blog/kyoto-garden-london-guide?utm_source=openai))",
+                    "name": "Kyoto Garden",
+                    "category": "일본식 정원",
+                    "tagline": "런던 서쪽에서 현지인들이 자주 추천하는 조용한 정원 중 하나로, 물과 돌, 나무 구성이 예뻐 사진도 잘 나와요. 번화가와 달리 속도를 확 낮출 수 있는 숨은 쉼터입니다. ([timeout.com](https://www.timeout.com/london/news/london-is-officially-one-of-the-best-cities-in-the-world-for-green-spaces-052825?utm_source=openai))",
                     "tips": [
-                        "아침 일찍이나 해질 무렵이 한적합니다.",
-                        "비 온 뒤에는 바닥이 미끄러울 수 있어요.",
-                        "노팅힐·켄싱턴 일정과 함께 묶으면 이동이 편합니다."
+                        "비 오는 날보다 맑은 오전이 사진에 좋아요. ([timeout.com](https://www.timeout.com/london/things-to-do/londons-major-parks?utm_source=openai))",
+                        "가까운 켄싱턴/해머스미스 일정과 묶기 좋습니다. ([timeout.com](https://www.timeout.com/london/news/london-is-officially-one-of-the-best-cities-in-the-world-for-green-spaces-052825?utm_source=openai))",
+                        "크지 않아서 천천히 둘러도 부담이 적어요. ([timeout.com](https://www.timeout.com/london/things-to-do/londons-major-parks?utm_source=openai))"
                     ]
                 },
                 {
-                    "name": "Dennis Severs' House",
-                    "category": "체험형 역사 공간",
-                    "description": "실제 집을 18세기 가족이 살던 듯한 분위기로 구성한 몰입형 역사 공간입니다.",
-                    "why_recommended": "단순히 ‘구경하는 박물관’보다 몰입감 있는 경험을 좋아한다면 매우 잘 맞고, 런던의 역사 체험을 조금 더 감각적으로 즐길 수 있습니다. ([visitlondon.com](https://www.visitlondon.com/things-to-do/place/50657-dennis-severs-house?utm_source=openai))",
+                    "name": "Leighton House",
+                    "category": "하우스 뮤지엄",
+                    "tagline": "화려한 실내 장식과 독특한 분위기로 재방문 여행자 사이에서 만족도가 높은 편인 곳이에요. 대형 랜드마크보다 ‘조용히 좋은’ 런던을 보고 싶을 때 특히 어울립니다. ([timeout.com](https://www.timeout.com/london/things-to-do/secret-wonders-of-london-to-seek-out-on-your-next-walk?utm_source=openai))",
                     "tips": [
-                        "오픈 시간과 투어 방식이 변동될 수 있어 사전 확인이 중요합니다.",
-                        "조용히 감상하는 타입이라 혼잡한 시간은 피하는 편이 좋아요.",
-                        "스피탈필즈·리버풀 스트리트 동선과 잘 맞습니다."
+                        "사진과 건축에 관심 있으면 더 재미있어요. ([timeout.com](https://www.timeout.com/london/things-to-do/secret-wonders-of-london-to-seek-out-on-your-next-walk?utm_source=openai))",
+                        "근처 켄싱턴 동선에 넣으면 이동이 편합니다. ([timeout.com](https://www.timeout.com/london/things-to-do/londons-major-parks?utm_source=openai))",
+                        "오후보다 오전에 들르면 덜 붐빌 가능성이 높아요. ([timeout.com](https://www.timeout.com/london/things-to-do/secret-wonders-of-london-to-seek-out-on-your-next-walk?utm_source=openai))"
                     ]
                 }
             ],
             "sample_itinerary": [
                 {
                     "day": 1,
-                    "theme": "도심 적응 + 클래식 런던 입문",
-                    "morning": "도착 후 숙소에 짐을 풀고 코번트 가든이나 스트랜드 쪽으로 가볍게 이동해 동선 감을 잡아보세요. 처음 날은 무리하게 많이 넣기보다 런던 중심부의 거리 분위기와 대중교통 리듬에 익숙해지는 데 초점을 두면 좋습니다.",
-                    "afternoon": "브리티시 뮤지엄으로 가서 관심 있는 전시만 골라 보는 식으로 문화 여행의 첫 장을 여는 구성이 좋아요. 블룸즈버리의 조용한 거리와 함께 보면 ‘대도시인데도 학구적인’ 런던의 인상이 잘 잡힙니다.",
-                    "evening": "코번트 가든이나 소호 쪽에서 저녁을 먹고, 서쪽으로 천천히 걸어 돌아오며 첫날의 분위기를 정리해보세요. 너무 긴 이동보다는 맛집 한 곳과 짧은 산책을 묶는 편이 피로가 덜합니다."
+                    "theme": "런던 첫인상과 강변 적응",
+                    "summary": "도착 직후에는 무리하지 말고 사우스 뱅크를 중심으로 런던의 리듬에 천천히 들어가 보는 날이에요. ([timeout.com](https://www.timeout.com/london/things-to-do/best-london-things-to-do-2025?utm_source=openai))",
+                    "morning": "도착 후 숙소에 짐을 두고, 워털루나 사우스 뱅크 쪽으로 가볍게 걸어보세요. 비가 오면 실내 중심으로 바로 전환할 수 있게 동선을 짧게 잡는 게 좋아요. ([timeout.com](https://www.timeout.com/london/things-to-do/best-london-things-to-do-2025?utm_source=openai))",
+                    "afternoon": "Tate Modern이나 강변 산책로를 둘러보며 도시 풍경을 익혀보세요. 런던 특유의 회색 하늘과 강 풍경이 사진에 잘 담기는 시간대예요. ([timeout.com](https://www.timeout.com/london/things-to-do/the-most-instagrammable-places-in-london?utm_source=openai))",
+                    "evening": "첫 저녁은 워털루 인근에서 너무 멀지 않은 곳으로 잡고, 가볍게 야경을 보고 들어가면 부담이 적어요. 1월엔 해가 일찍 져서 저녁 일정이 생각보다 빨리 야경 모드로 넘어갑니다. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc?utm_source=openai))"
                 },
                 {
                     "day": 2,
-                    "theme": "왕실·중세 역사 코스",
-                    "morning": "타워 오브 런던을 중심으로 왕실과 권력의 역사를 읽는 시간을 가져보세요. 타워 힐 일대는 오전이 비교적 안정적이라, 이른 시간에 들어가면 관람 리듬이 좋습니다.",
-                    "afternoon": "타워브리지와 시티 오브 런던 주변을 걸은 뒤, 여유가 있으면 뱅크 쪽으로 넘어가 런던의 금융·고전 건축 분위기를 함께 느껴보세요. Postman's Park 같은 작은 공간을 끼워 넣으면 동선이 훨씬 부드러워집니다.",
-                    "evening": "시티나 스피탈필즈 쪽에서 가볍게 식사하고, 피곤하면 숙소로 일찍 복귀해도 좋은 날입니다. 역사 여행은 생각보다 체력 소모가 크니 첫 이틀엔 야간 일정을 과하게 넣지 않는 편이 좋아요."
+                    "theme": "시장과 요즘 런던 맛집",
+                    "summary": "Borough Market과 남쪽 강변을 묶어 먹는 즐거움을 중심으로 보내는 날이에요. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
+                    "morning": "브런치 타임에 Borough Market 근처를 둘러보며 시장 분위기를 느껴보세요. 사람 많은 시간대가 싫다면 오픈 직후가 편합니다. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
+                    "afternoon": "OMA 같은 화제의 식당을 중심으로 점심을 즐기고, 이후에는 강변을 따라 가볍게 산책해 보세요. 먹고 바로 이동하기보다 한두 블록 정도 여유 있게 걷는 게 런던식 만족도를 높여줘요. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))",
+                    "evening": "저녁은 너무 멀리 가지 말고 같은 권역에서 마무리하면 동선이 깔끔해요. 강변 조명이 켜질 즈음 사진도 함께 챙기기 좋습니다. ([timeout.com](https://www.timeout.com/london/things-to-do/the-most-instagrammable-places-in-london?utm_source=openai))"
                 },
                 {
                     "day": 3,
-                    "theme": "사우스뱅크 미술·강변 데이",
-                    "morning": "Tate Modern에서 현대미술을 보고, 템스강변을 따라 천천히 걷는 코스로 시작해보세요. 비가 와도 실내와 실외를 섞기 쉬운 지역이라 1월에도 만족도가 높습니다.",
-                    "afternoon": "밀레니엄 브리지나 강변 산책로를 따라 세인트폴 근처까지 이동하며 런던의 스카이라인을 감상해보세요. 중간에 카페나 베이커리에서 쉬어 가면 하루가 더 풍성해집니다.",
-                    "evening": "사우스뱅크 센터 근처나 런던아이 쪽에서 저녁 시간을 보내면 야경과 강변 분위기를 함께 즐길 수 있습니다. 이 날은 식사보다 ‘분위기’에 무게를 두면 잘 맞아요."
+                    "theme": "자연과 정원에 집중하는 날",
+                    "summary": "1월의 런던에서 가장 좋은 회복 루트는 공원과 정원이에요. Kew Gardens 같은 곳에서 도시의 속도를 잠시 늦춰보세요. ([timeout.com](https://www.timeout.com/london/news/london-is-officially-one-of-the-best-cities-in-the-world-for-green-spaces-052825?utm_source=openai))",
+                    "morning": "Kew Gardens를 천천히 둘러보며 온실과 정원을 함께 즐겨보세요. 아침대가 비교적 한산해 사진과 산책 모두 유리합니다. ([timeout.com](https://www.timeout.com/london/news/london-is-officially-one-of-the-best-cities-in-the-world-for-green-spaces-052825?utm_source=openai))",
+                    "afternoon": "정원 관람 후에는 리치먼드 쪽이나 템스 강변에서 산책 위주로 보내면 좋아요. 겨울 바람이 차니 중간중간 카페나 실내로 피신할 수 있게 계획하세요. ([metoffice.gov.uk](https://www.metoffice.gov.uk/blog/2026/met-office-weather-records-for-january?utm_source=openai))",
+                    "evening": "저녁은 숙소 근처로 돌아와 무리 없는 식사로 마무리하는 편이 좋습니다. 1월엔 체력이 빨리 떨어질 수 있어 ‘일찍 쉬기’가 오히려 여행 만족도를 올려줘요. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc?utm_source=openai))"
                 },
                 {
                     "day": 4,
-                    "theme": "미식 집중 + 시장 탐방",
-                    "morning": "버러 마켓에서 가볍게 브런치 감각으로 시작하고, 시장 주변을 천천히 둘러보세요. 아침~점심 시간대가 가장 활기차고, 맛집 탐색에 적합합니다.",
-                    "afternoon": "Oma가 있는 버러 마켓 일대를 중심으로 식사와 시장, 강변 산책을 묶어보세요. 식사 후에는 런던브리지나 사우스뱅크 방향으로 이동해 소화 겸 산책을 이어가기 좋습니다.",
-                    "evening": "여유가 있으면 이날 저녁을 Miga나 Plates 같은 ‘기억에 남는 한 끼’로 쓰는 것도 좋아요. 런던 미식은 낮의 시장 분위기와 밤의 정식 식사가 대비될 때 더 매력적입니다."
+                    "theme": "사진 스팟과 조용한 동네 산책",
+                    "summary": "Little Venice와 Regent's Canal처럼 물가 풍경이 예쁜 곳을 중심으로 사진을 많이 남기는 날이에요. ([timeout.com](https://www.timeout.com/london/things-to-do/the-most-instagrammable-places-in-london?utm_source=openai))",
+                    "morning": "운하 주변을 걸으며 조용한 런던의 얼굴을 찍어보세요. 해가 있는 시간대에 가야 물빛과 건물 색감이 가장 예뻐요. ([timeout.com](https://www.timeout.com/london/things-to-do/the-most-instagrammable-places-in-london?utm_source=openai))",
+                    "afternoon": "근처에서 가벼운 점심을 먹고, Primrose Hill 쪽으로 넘어가 스카이라인을 보는 코스로 이어가면 좋아요. 걷는 거리 대비 성취감이 큰 날입니다. ([timeout.com](https://www.timeout.com/london/things-to-do/the-most-instagrammable-places-in-london?utm_source=openai))",
+                    "evening": "해질 무렵엔 미리 야외 포인트를 끝내고 실내 식사로 들어가는 게 안전해요. 1월 런던은 어두워지는 속도가 빨라 사진 타이밍을 놓치기 쉽습니다. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc?utm_source=openai))"
                 },
                 {
                     "day": 5,
-                    "theme": "숨은 역사와 개성 있는 공간",
-                    "morning": "Sir John Soane's Museum처럼 규모는 작지만 밀도 높은 공간부터 시작해보세요. 긴 줄을 서는 대형 명소보다, 집중해서 보는 장소를 넣으면 여행의 결이 풍부해집니다.",
-                    "afternoon": "Postman's Park나 인근 시티 지역의 조용한 골목을 걸으며 도심의 숨은 결을 느껴보세요. 도시의 바쁜 얼굴과 다른, 정적인 런던을 만나는 날로 잡으면 좋습니다.",
-                    "evening": "Dennis Severs' House 같은 몰입형 공간을 넣어 ‘보고 끝나는 관람’이 아니라 분위기를 체험하는 방향으로 마무리해보세요. 저녁 일정은 길지 않게 잡는 편이 어울립니다."
+                    "theme": "현지 감성의 숨은 동네 탐방",
+                    "summary": "관광객 밀도보다 ‘현지 생활감’이 느껴지는 숨은 스팟들을 엮어서 보는 날이에요. ([reddit.com](https://www.reddit.com/r/london/comments/1sjo0i2/embankment_gardens/?utm_source=openai))",
+                    "morning": "Embankment Gardens처럼 조용한 도심 정원에서 하루를 시작해 보세요. 붐비지 않으면서도 런던스러운 사진이 잘 나오는 타입입니다. ([reddit.com](https://www.reddit.com/r/london/comments/1sjo0i2/embankment_gardens/?utm_source=openai))",
+                    "afternoon": "New River Path 같은 산책 코스를 일부만 걸으며 동네의 결을 느껴보세요. 유명 관광지보다 덜 화려하지만, 여행 기억은 더 진하게 남는 편이에요. ([timeout.com](https://www.timeout.com/london/things-to-do/secret-wonders-of-london-to-seek-out-on-your-next-walk?utm_source=openai))",
+                    "evening": "저녁에는 동네 술집이나 작은 식당에서 천천히 마무리하는 흐름이 잘 맞아요. 무리한 이동보다 ‘한 지역 깊게 보기’가 이 날의 핵심입니다. ([timeout.com](https://www.timeout.com/london/things-to-do/secret-wonders-of-london-to-seek-out-on-your-next-walk?utm_source=openai))"
                 },
                 {
                     "day": 6,
-                    "theme": "서런던 산책 + 휴식",
-                    "morning": "Holland Park와 Kyoto Garden에서 천천히 산책하며 한 템포 쉬어 가세요. 1월에는 화려한 꽃보다 정적인 풍경이 잘 어울리고, 날씨가 흐려도 차분한 매력이 있습니다.",
-                    "afternoon": "노팅힐이나 켄싱턴 쪽으로 옮겨 카페, 서점, 작은 상점들을 둘러보세요. 가능하다면 Leighton House처럼 미감 있는 공간을 넣어 문화 취향을 이어가면 좋습니다.",
-                    "evening": "이날은 The Ledbury 같은 고급 식사로 여행의 하이라이트를 두기 좋습니다. 서런던은 분위기가 세련돼서 ‘조용히 좋은 저녁’을 보내기 좋습니다."
+                    "theme": "파인다이닝과 서쪽 런던",
+                    "summary": "런던의 식사 밀도를 제대로 느끼고 싶다면 노팅힐·켄싱턴 쪽의 고급 식당과 분위기 좋은 동네를 묶어보세요. ([timeout.com](https://www.timeout.com/london/news/38-london-restaurants-have-been-named-the-best-in-the-uk-in-a-prestigious-new-list-and-this-one-ranks-highest-120525?utm_source=openai))",
+                    "morning": "늦은 아침에는 서쪽 런던의 조용한 골목을 산책하며 카페 한 곳 정도만 가볍게 들르는 게 좋아요. 이 지역은 사진보다 ‘분위기’가 강점입니다. ([timeout.com](https://www.timeout.com/london/news/38-london-restaurants-have-been-named-the-best-in-the-uk-in-a-prestigious-new-list-and-this-one-ranks-highest-120525?utm_source=openai))",
+                    "afternoon": "The Ledbury 같은 곳을 여행의 메인 식사로 넣거나, 비슷한 결의 미식 경험을 즐겨보세요. 런던에서 한 끼를 강하게 남기고 싶을 때 적합합니다. ([timeout.com](https://www.timeout.com/london/news/38-london-restaurants-have-been-named-the-best-in-the-uk-in-a-prestigious-new-list-and-this-one-ranks-highest-120525?utm_source=openai))",
+                    "evening": "식사 후에는 너무 빡빡하게 움직이지 말고 근처 동네를 조금 더 걷는 정도로 마무리하세요. 고급 레스토랑은 식사 자체가 이벤트라서 일정도 느긋해야 좋습니다. ([timeout.com](https://www.timeout.com/london/news/38-london-restaurants-have-been-named-the-best-in-the-uk-in-a-prestigious-new-list-and-this-one-ranks-highest-120525?utm_source=openai))"
                 },
                 {
                     "day": 7,
-                    "theme": "그리니치로 마무리하는 강변 여행",
-                    "morning": "배나 열차로 Greenwich로 이동해 강변 도시의 분위기를 느껴보세요. 이동 자체가 관광이 되는 구간이라, 마지막 날의 여운을 남기기 좋습니다.",
-                    "afternoon": "Royal Observatory, National Maritime Museum, Queen's House 중 관심사에 맞는 곳을 골라 보고, Greenwich Market에서 간단히 먹거리도 즐겨보세요. 역사와 시장, 전망이 균형 있게 섞여 있어 마무리 코스로 참 좋습니다.",
-                    "evening": "템스강이나 시내로 돌아와 마지막 저녁은 무리하지 말고 가장 마음에 남은 식사 한 번으로 정리해보세요. 여행의 마지막 날은 이동 시간을 넉넉히 잡는 편이 안전합니다."
+                    "theme": "미련 없이 정리하는 출국 전날",
+                    "summary": "남은 힘으로 짧고 예쁜 곳만 다시 한 번 챙기고, 공항/역 이동이 쉬운 방향으로 마무리하는 날이에요. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc?utm_source=openai))",
+                    "morning": "시간이 맞으면 마지막으로 가보고 싶었던 정원이나 강변 스팟을 짧게 들러보세요. 1월엔 날씨 변수 때문에 장거리 이동보다 가까운 곳이 안전합니다. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc?utm_source=openai))",
+                    "afternoon": "쇼핑보다 짐 정리와 이동 동선 확인을 우선하는 편이 좋아요. 블룸즈버리나 킹스 크로스 쪽에 있으면 이동 안정성이 좋습니다. ([timeout.com](https://www.timeout.com/london/things-to-do/secret-wonders-of-london-to-seek-out-on-your-next-walk?utm_source=openai))",
+                    "evening": "공항 이동 전 마지막 식사는 너무 무겁지 않게, 익숙하고 실패 확률 낮은 곳으로 마무리하는 걸 추천해요. 여행의 마지막은 ‘잘 먹고, 덜 급하게’가 가장 중요합니다. ([timeout.com](https://www.timeout.com/london/news/the-best-restaurant-in-london-in-2025-has-been-crowned-by-time-out-052025?utm_source=openai))"
+                }
+            ]
+        }
+    },
+    "런던 · 3월 · 7박": {
+        "destination": "런던",
+        "travel_month": "3월",
+        "duration": 7,
+        "styles": [
+            "맛집",
+            "힐링"
+        ],
+        "request": "아이랑 같이",
+        "guide": {
+            "destination_summary": "런던은 미쉐린급부터 캐주얼 맛집, 큰 공원과 운하 산책까지 한 번에 묶기 좋은 도시라서, **맛집 + 힐링 + 아이 동반** 여행에 잘 맞아요. 특히 3월은 봄이 시작되지만 날씨 변동이 커서, 실내 명소와 공원 산책을 섞는 구성이 좋습니다. ([guide.michelin.com](https://guide.michelin.com/us/en/travel-guide/london?utm_source=openai))",
+            "best_season": "아이와 함께라면 **5~9월**이 가장 편하지만, 3월도 비교적 한적해서 미술관·박물관 중심으로 다니기 좋습니다. 다만 바람과 비가 섞일 수 있어 실내/실외를 유연하게 섞는 일정이 좋아요. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsveqyg?utm_source=openai))",
+            "weather": {
+                "climate_summary": "런던의 3월은 초봄이라 낮에는 부드럽지만 아침·저녁은 꽤 서늘하고, 비가 자주 섞이는 편이에요. 3월은 대체로 변덕스러운 전환기 날씨로 보는 게 맞습니다. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsveqyg?utm_source=openai))",
+                "expected_conditions": "평년 기준으로 3월 런던은 맑은 날도 있지만 흐림·이슬비·바람이 번갈아 오는 편이에요. 낮에는 산책이 가능해도, 체감온도는 기온보다 낮게 느껴질 수 있습니다. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsveqyg?utm_source=openai))",
+                "avg_temp_high_c": 11,
+                "avg_temp_low_c": 3,
+                "rainy_days_per_month": 10,
+                "packing_tips": [
+                    "방수 재킷 1벌",
+                    "겹쳐 입는 옷",
+                    "미끄럽지 않은 운동화",
+                    "얇은 목도리",
+                    "아이용 여벌 양말"
+                ]
+            },
+            "budget": {
+                "accommodation_per_night": "18-40만원",
+                "meal_per_day": "8-18만원",
+                "transportation": "2-5만원",
+                "attractions": "5-15만원",
+                "total_range": "203-576만원",
+                "notes": "3월 시즌성, 환율, 숙소 위치, 식사 수준, 아이 동반 추가비에 따라 달라질 수 있으니 참고용으로 봐 주세요."
+            },
+            "neighborhoods": [
+                {
+                    "name": "South Kensington",
+                    "vibe": "박물관과 공원이 가까워 아이 동반에 특히 편하고, 전반적으로 안정적이고 조용한 분위기예요. 큰 동선 없이도 자연스럽게 쉬어가기 좋아요. ([visitlondon.com](https://www.visitlondon.com/where-to-stay/where-to-stay-in-london-with-kids?utm_source=openai))",
+                    "good_for": [
+                        "아이 동반",
+                        "첫 방문자",
+                        "박물관 동선"
+                    ],
+                    "price_level": "고가"
+                },
+                {
+                    "name": "Covent Garden",
+                    "vibe": "식당, 공연, 쇼핑, 도보 동선이 밀집한 중심지라 여행 감도가 높아요. 다만 붐빌 수 있어서 아침·이른 저녁 활용이 좋아요. ([guide.michelin.com](https://guide.michelin.com/us/en/travel-guide/london?utm_source=openai))",
+                    "good_for": [
+                        "맛집 탐방",
+                        "도보 여행",
+                        "짧은 체류"
+                    ],
+                    "price_level": "고가"
+                },
+                {
+                    "name": "Paddington / Little Venice",
+                    "vibe": "운하와 주거지 분위기가 섞여 있어서 비교적 편안하고, 산책 중심의 힐링 동선이 잘 나와요. 가족 여행자에게도 무난한 편입니다. ([visitlondon.com](https://www.visitlondon.com/where-to-stay/where-to-stay-in-london-with-kids?utm_source=openai))",
+                    "good_for": [
+                        "힐링 산책",
+                        "가족 여행",
+                        "조용한 숙소"
+                    ],
+                    "price_level": "중가"
+                }
+            ],
+            "restaurants": [
+                {
+                    "name": "Dishoom",
+                    "category": "인도식 캐주얼 다이닝",
+                    "tagline": "런던에서 가장 실패 확률이 낮은 ‘분위기 좋은 맛집’ 중 하나예요. 아침·브런치부터 저녁까지 탄탄해서 아이와 함께 가도 부담이 적습니다. ([timeout.com](https://www.timeout.com/about/latest-news/the-gift-that-keeps-on-giving-50-off-food-at-12-of-londons-best-restaurants-in-2018-111417?utm_source=openai))",
+                    "tips": [
+                        "점심 피크 전 도착",
+                        "지점별 대기가 큼",
+                        "아이와는 이른 시간 추천"
+                    ]
+                },
+                {
+                    "name": "Padella",
+                    "category": "이탈리안",
+                    "tagline": "파스타 좋아하면 꼭 넣을 만한 대표급 캐주얼 맛집이에요. 회전이 빠르지만 대기가 잦아서 시간 전략이 중요합니다. ([timeout.com](https://www.timeout.com/london/news/all-the-london-restaurants-that-have-won-and-lost-michelin-stars-for-in-the-2025-michelin-guide-021125?utm_source=openai))",
+                    "tips": [
+                        "오픈 직후 방문",
+                        "웨이팅 예상",
+                        "보로마켓 일정과 묶기"
+                    ]
+                },
+                {
+                    "name": "Hoppers",
+                    "category": "스리랑카·남인도풍",
+                    "tagline": "향신료는 선명하지만 분위기는 가볍고 활기 있어서 가족 식사로도 괜찮아요. 소량 여러 메뉴를 나눠 먹기 좋아 아이와 함께 즐기기 좋습니다. ([guide.michelin.com](https://guide.michelin.com/us/en/article/michelin-guide-ceremony/every-michelin-star-restaurant-in-london-full-list?utm_source=openai))",
+                    "tips": [
+                        "매운 메뉴는 조절",
+                        "저녁 피크 전 추천",
+                        "공유 주문이 편함"
+                    ]
+                },
+                {
+                    "name": "Roti King",
+                    "category": "말레이·싱가포르풍",
+                    "tagline": "현지인 재방문이 많은 편한 한 끼 스타일로, 과하게 격식 차리지 않아도 돼서 여행 중간에 넣기 좋아요. 든든하고 회전도 비교적 빠른 편입니다. ([timeout.com](https://www.timeout.com/about/latest-news/the-gift-that-keeps-on-giving-50-off-food-at-12-of-londons-best-restaurants-in-2018-111417?utm_source=openai))",
+                    "tips": [
+                        "점심 시간 혼잡",
+                        "캐주얼 복장 OK",
+                        "근처 이동 동선과 함께"
+                    ]
+                }
+            ],
+            "attractions": [
+                {
+                    "name": "Science Museum",
+                    "category": "박물관",
+                    "tagline": "아이와 함께라면 거의 필수급인 런던 대표 가족 명소예요. 체험형 전시가 많아 날씨가 안 좋은 날에도 만족도가 높습니다. ([visitlondon.com](https://www.visitlondon.com/things-to-do/family-activities/101-things-to-do-with-kids-in-london?utm_source=openai))",
+                    "tips": [
+                        "오전 입장 추천",
+                        "체험존 위주로 보기",
+                        "주변 박물관과 묶기"
+                    ]
+                },
+                {
+                    "name": "Natural History Museum",
+                    "category": "박물관",
+                    "tagline": "공룡·자연사 전시로 아이 반응이 좋고, 건물 자체도 인상적이에요. 런던 여행 초반에 넣으면 분위기를 확 끌어올려 줍니다. ([visitlondon.com](https://www.visitlondon.com/things-to-do/family-activities/101-things-to-do-with-kids-in-london?utm_source=openai))",
+                    "tips": [
+                        "주말 혼잡",
+                        "예약 확인",
+                        "짧게 핵심 전시만 봐도 충분"
+                    ]
+                },
+                {
+                    "name": "Regent's Park",
+                    "category": "공원",
+                    "tagline": "도심 속에서 가장 편하게 쉬어갈 수 있는 대표 공원 중 하나예요. 날씨가 허락하면 산책, 피크닉, 아이 쉬는 시간을 한 번에 해결하기 좋습니다. ([visitlondon.com](https://www.visitlondon.com/where-to-stay/where-to-stay-in-london-with-kids?utm_source=openai))",
+                    "tips": [
+                        "오전 산책이 쾌적",
+                        "보트·놀이터 활용",
+                        "인근 카페와 연결"
+                    ]
+                },
+                {
+                    "name": "Kew Gardens",
+                    "category": "식물원",
+                    "tagline": "조용하게 걷고 쉬고 싶은 일정에 잘 맞는 힐링형 명소예요. 아이와 함께 자연 관찰하기도 좋아서 도시 여행의 리셋 포인트가 됩니다. ([metoffice.gov.uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpuc7fds?utm_source=openai))",
+                    "tips": [
+                        "반나절 이상 잡기",
+                        "비 오면 실내 온실 활용",
+                        "여유 있는 날 배치"
+                    ]
+                }
+            ],
+            "hidden_gems": [
+                {
+                    "name": "Walworth Garden",
+                    "category": "도시정원",
+                    "tagline": "현지 커뮤니티 감성이 살아 있는 작은 오아시스처럼 즐기기 좋은 곳이에요. 번화한 관광지보다 한 템포 느리게 쉬고 싶을 때 잘 맞습니다. ([londonist.com](https://londonist.com/london/secret/walworth-garden-hidden-kennington?utm_source=openai))",
+                    "tips": [
+                        "한적한 오전 추천",
+                        "산책 겸 가볍게",
+                        "근처 동네와 함께 보기"
+                    ]
+                },
+                {
+                    "name": "Little Venice",
+                    "category": "운하 산책",
+                    "tagline": "조용한 물가 풍경이 좋아서 런던에서 가장 편안한 힐링 스팟 중 하나예요. 아이와 느긋하게 걷거나 보트·운하 풍경을 보기 좋습니다. ([visitlondon.com](https://www.visitlondon.com/where-to-stay/where-to-stay-in-london-with-kids?utm_source=openai))",
+                    "tips": [
+                        "해질 무렵 산책",
+                        "강풍 날은 체감 추움",
+                        "Paddington과 연결"
+                    ]
+                },
+                {
+                    "name": "Postman's Park",
+                    "category": "작은 공원",
+                    "tagline": "아주 크진 않지만 ‘잠깐 쉬어가기 좋은 런던’의 느낌이 강한 곳이에요. 일정 사이에 넣으면 여행 피로를 잘 풀어줍니다. ([reddit.com](https://www.reddit.com/r/london/comments/1jhl6gv?utm_source=openai))",
+                    "tips": [
+                        "짧게 들르기 좋음",
+                        "점심 전후 휴식용",
+                        "근처 도보 동선 활용"
+                    ]
+                },
+                {
+                    "name": "Green Park의 숨은 구간 산책",
+                    "category": "도심 산책",
+                    "tagline": "공원 자체는 유명하지만, 실제로는 바쁜 중심가에서 가장 조용하게 숨 돌리기 좋은 구간이에요. 아이와 함께 잠깐 쉬며 도심 감성을 느끼기 좋습니다. ([timeout.com](https://www.timeout.com/london/news/a-brand-new-hidden-london-tour-explores-secret-areas-of-green-park-tube-station-102524?utm_source=openai))",
+                    "tips": [
+                        "버킹엄궁 동선과 연결",
+                        "아침이 가장 한적",
+                        "벤치 휴식 포인트 많음"
+                    ]
+                }
+            ],
+            "sample_itinerary": [
+                {
+                    "day": 1,
+                    "theme": "도착·적응",
+                    "summary": "느린 첫날",
+                    "morning": "호텔 체크인 · 주변 산책",
+                    "afternoon": "Covent Garden 가볍게 둘러보기",
+                    "evening": "Dishoom에서 편안한 첫 식사"
+                },
+                {
+                    "day": 2,
+                    "theme": "박물관 데이",
+                    "summary": "아이와 체험",
+                    "morning": "Science Museum 관람",
+                    "afternoon": "Natural History Museum",
+                    "evening": "South Kensington에서 조용히 저녁"
+                },
+                {
+                    "day": 3,
+                    "theme": "도심 산책",
+                    "summary": "왕실 공원 걷기",
+                    "morning": "St James’s Park 산책",
+                    "afternoon": "Green Park 쪽 여유 걷기",
+                    "evening": "Piccadilly 근처 식사"
+                },
+                {
+                    "day": 4,
+                    "theme": "맛집 탐방",
+                    "summary": "마켓 중심",
+                    "morning": "Padella 전후 보로마켓",
+                    "afternoon": "런던브리지·강변 걷기",
+                    "evening": "남쪽 강변에서 간단한 저녁"
+                },
+                {
+                    "day": 5,
+                    "theme": "힐링 휴식",
+                    "summary": "운하 느긋하게",
+                    "morning": "Little Venice 산책",
+                    "afternoon": "Regent's Park 피크닉",
+                    "evening": "Paddington 근처 가벼운 식사"
+                },
+                {
+                    "day": 6,
+                    "theme": "동네 감성",
+                    "summary": "조용한 숨은곳",
+                    "morning": "Walworth Garden 산책",
+                    "afternoon": "Postman's Park 잠깐 휴식",
+                    "evening": "Hoppers에서 캐주얼 저녁"
+                },
+                {
+                    "day": 7,
+                    "theme": "자연 충전",
+                    "summary": "식물원 한가득",
+                    "morning": "Kew Gardens",
+                    "afternoon": "온실·정원 천천히 보기",
+                    "evening": "강변 근처 디저트와 휴식"
+                },
+                {
+                    "day": 8,
+                    "theme": "마무리",
+                    "summary": "가볍게 정리",
+                    "morning": "기념품 쇼핑",
+                    "afternoon": "남은 동네 재방문",
+                    "evening": "공항 이동 전 이른 식사"
                 }
             ]
         }

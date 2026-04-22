@@ -22,8 +22,7 @@ st.set_page_config(
 class Place(BaseModel):
     name: str
     category: str
-    description: str
-    why_recommended: str
+    tagline: str
     tips: list[str]
 
 
@@ -37,6 +36,9 @@ class Neighborhood(BaseModel):
 class Weather(BaseModel):
     climate_summary: str
     expected_conditions: str
+    avg_temp_high_c: int
+    avg_temp_low_c: int
+    rainy_days_per_month: int
     packing_tips: list[str]
 
 
@@ -52,6 +54,7 @@ class Budget(BaseModel):
 class DayPlan(BaseModel):
     day: int
     theme: str
+    summary: str
     morning: str
     afternoon: str
     evening: str
@@ -120,28 +123,38 @@ def generate_travel_guide(destination, styles, duration, travel_month, request):
     - restaurants / attractions / hidden_gems: 각각 4개씩 추천.
       - hidden_gems는 '조금 덜 유명한 관광지'가 아니라, 현지인이나 재방문 여행자 사이에서
         언급되는 곳을 찾을 것.
-    - neighborhoods: 숙소를 잡기 좋은 지역 3곳.
-      - 실제 호텔 이름이나 가격은 쓰지 말고, 동네의 분위기와 어떤 여행자에게 맞는지를 중심으로.
-      - price_level은 "저가 / 중가 / 고가" 수준의 정성적 표현만.
+    - Place.tagline: 설명과 추천 이유를 자연스럽게 합친 요약. 1~2문장 정도로 자유롭게.
+      예: "24시간 운영하는 런던 베이글의 성지로, 소금에 절인 솔트비프 베이글이 시그니처예요."
+    - Place.tips: 방문 시간대, 웨이팅, 교통 등 실용적인 팁 2~3개.
+    - neighborhoods: 숙소 잡기 좋은 지역 3곳.
+      - vibe: 동네 분위기를 1~2문장으로.
+      - good_for: "이런 분께 추천" 태그 2~3개. 짧은 키워드 형태. 예: ["첫 방문자", "쇼핑 러버", "야경 스팟"]
+      - price_level: 반드시 **"저가" / "중가" / "고가" 셋 중 하나**로만.
+      - 실제 호텔 이름이나 가격은 쓰지 말 것.
     - weather:
-      - climate_summary: 해당 여행지의 전반적인 기후 특성.
-      - expected_conditions: '{travel_month}'에 예상되는 날씨 (평년 기준 또는 최신 예보).
-      - packing_tips: 시기에 맞춰 챙기면 좋은 것들 3~5개.
-    - budget: 1인 기준, 원화(KRW)로 표기. **단일 숫자 금지, 반드시 범위로**.
-      - 범위 표기는 물결표(~) 대신 **하이픈(-)이나 '에서'를 사용**.
-        예: "8-15만원 (3성급 기준)", "1만원에서 3만원 (현지 식당 한 끼)"
+      - climate_summary: 전반적인 기후 특성을 1~2문장으로.
+      - expected_conditions: '{travel_month}' 예상 날씨를 1~2문장으로.
+      - avg_temp_high_c / avg_temp_low_c: '{travel_month}'의 **평년 최고/최저 기온 정수(°C)**.
+      - rainy_days_per_month: '{travel_month}'에 비가 오는 날 수 (정수, 0~30). 평년 기준.
+      - packing_tips: 3~5개.
+    - budget: 1인 기준, 원화(KRW). **단일 숫자 금지, 반드시 범위로**.
+      - 범위 표기는 물결표(~) 대신 **하이픈(-) 사용**. 예: "8-15만원", "1-3만원".
       - total_range는 기간 전체 총액 범위.
       - notes에 "시즌/환율/개인 소비에 따라 달라질 수 있으니 참고용"임을 반드시 명시.
     - sample_itinerary: {duration + 1}일 분량의 **참고용 샘플 일정**.
+      - 표 형식으로 표시되므로 **모든 텍스트를 매우 간결**하게 작성할 것.
       - 실제 고정 일정이 아니라, "이 여행지에서 하루를 이렇게 보낼 수도 있다"는 감을 주는 예시.
       - 각 날마다:
         - day: 1부터 시작하는 일차
-        - theme: 그 날의 테마 (예: "구시가지 도보 탐방", "자연/휴식", "시장·먹거리 데이")
-        - morning / afternoon / evening: 각 시간대에 할 만한 활동을 2~3문장으로 서술형.
+        - theme: 그 날의 테마. **10자 이내의 짧은 문구**. 예: "구시가지 탐방", "자연·힐링"
+        - summary: 그 날의 핵심을 **15자 이내의 짧은 문구**로. 예: "현지인 동선으로 걷기"
+        - morning / afternoon / evening: **30자 이내의 짧은 구문 1~2개**로 활동 요약.
+          예시:
+            morning: "브릭레인 베이글에서 솔트비프 아침"
+            afternoon: "테이트 모던 관람 · 밀레니엄 브리지 산책"
+            evening: "보로 마켓에서 저녁 · 펍에서 에일 한 잔"
       - 동선이 자연스럽게 같은 지역끼리 묶을 것.
       - 위에서 추천한 restaurants / attractions / neighborhoods의 장소를 자연스럽게 녹여낼 것.
-    - Place.tips: 방문 시간대, 웨이팅, 교통 등 실용적인 팁 위주.
-    - why_recommended: 사용자의 여행 스타일과 어떻게 맞는지 구체적으로.
     - 모든 텍스트는 한국어로 작성.
     """
 
@@ -155,66 +168,125 @@ def generate_travel_guide(destination, styles, duration, travel_month, request):
     return response.output_parsed
 
 
+def rain_stats(weather, trip_days):
+    monthly = weather.get("rainy_days_per_month")
+  
+    expected_days = monthly / 30 * trip_days
+
+    if expected_days < 0.5:
+        expected_text = "1일 미만"
+    else:
+        expected_text = f"약 {round(expected_days)}일"
+
+    return {
+        "monthly": monthly,
+        "expected_text": expected_text,
+    }
+
+
 def render_place_card(place):
+    name = place["name"]
+    category = place.get("category", "")
+    tagline = place.get("tagline") or place.get("description", "")
+
+    label = f"📍 {name}  ·  {category}"
+    if tagline:
+        label += f"  ·  {tagline}"
+
+    with st.expander(label):
+        tips = place.get("tips", [])
+        if tips:
+            for tip in tips:
+                st.write(f"💡 {tip}")
+        else:
+            st.caption("추가 팁 정보가 없어요.")
+
+
+def render_summary_metrics(entry, guide):
+    weather = guide["weather"]
+    budget = guide["budget"]
+    duration = entry["duration"]
+    trip_days = duration + 1
+
+    stats = rain_stats(weather, trip_days)
+
+    col1, col2, col3, col4 = st.columns(4)
+    col1.metric("📅 기간", f"{duration}박 {trip_days}일")
+    col2.metric(
+        f"🌡️ {entry['travel_month']} 기온",
+        f"{weather['avg_temp_low_c']}–{weather['avg_temp_high_c']}°C",
+    )
+    col3.metric(
+        "☔ 기간 중 비 예상",
+        stats["expected_text"],
+        delta=f"{entry['travel_month']} 평균 {stats['monthly']}일",
+        delta_color="off",
+    )
+    col4.metric("💰 예상 예산 (1인)", md_safe(budget["total_range"]))
+
+
+def render_weather_card(entry, weather):
     with st.container(border=True):
-        st.markdown(f"**{place['name']}**  ·  _{place['category']}_")
-        st.write(place["description"])
-        st.markdown(f"👉 **추천 이유**: {place['why_recommended']}")
-        if place.get("tips"):
-            with st.expander("💡 방문 팁"):
-                for tip in place["tips"]:
-                    st.markdown(f"- {tip}")
+        st.subheader("🌤️ 날씨")
+
+        st.caption(weather["climate_summary"])
+
+        st.caption(f"{entry['travel_month']} 예상")
+        st.write(weather["expected_conditions"])
+
+        tips = weather.get("packing_tips", [])
+        if tips:
+            with st.expander("🎒 챙기면 좋아요"):
+                for tip in tips:
+                    st.write(f"• {tip}")
 
 
-def render_guide(entry):
-    guide = entry["guide"]
+def render_budget_card(budget):
+    with st.container(border=True):
+        st.subheader("💰 예산 상세 (1인 기준)")
 
-    st.divider()
-    st.subheader(f"🌍 {entry['destination']} 여행 가이드")
-    st.write(guide["destination_summary"])
-    st.caption(f"📅 추천 시즌: {guide['best_season']}")
+        for label, value in [
+            ("🏨 숙박 / 박", budget["accommodation_per_night"]),
+            ("🍽️ 식사 / 일", budget["meal_per_day"]),
+            ("🚃 교통", budget["transportation"]),
+            ("🎟️ 관광 / 입장료", budget["attractions"]),
+        ]:
+            c1, c2 = st.columns([1, 1])
+            c1.write(label)
+            c2.write(md_safe(value))
 
-    col_w, col_b = st.columns(2)
+        st.warning(budget["notes"], icon="⚠️")
 
-    with col_w:
-        with st.container(border=True):
-            st.markdown("#### 🌤️ 날씨")
-            st.write(guide["weather"]["climate_summary"])
-            st.markdown(
-                f"**{entry['travel_month']} 예상**  \n{guide['weather']['expected_conditions']}"
-            )
-            st.markdown("**짐 싸기 팁**")
-            for tip in guide["weather"]["packing_tips"]:
-                st.markdown(f"- {tip}")
 
-    with col_b:
-        with st.container(border=True):
-            st.markdown("#### 💰 예상 예산 (1인 기준)")
-            budget = guide["budget"]
-            st.markdown(f"**총 예산 범위**: {md_safe(budget['total_range'])}")
-            st.markdown(f"- 🏨 숙박 / 박: {md_safe(budget['accommodation_per_night'])}")
-            st.markdown(f"- 🍽️ 식사 / 일: {md_safe(budget['meal_per_day'])}")
-            st.markdown(f"- 🚃 교통: {md_safe(budget['transportation'])}")
-            st.markdown(f"- 🎟️ 관광 / 입장료: {md_safe(budget['attractions'])}")
-            st.caption(f"ℹ️ {budget['notes']}")
+def render_neighborhoods(neighborhoods):
+    if not neighborhoods:
+        return
 
-    st.markdown("### 🏘️ 숙소 잡기 좋은 지역")
+    st.subheader("🏘️ 숙소 잡기 좋은 지역")
     st.caption(
         "AI가 추천하는 동네와 그 이유예요. 실제 호텔 가격·예약 가능 여부는 예약 사이트에서 확인해 주세요."
     )
-    neighborhoods = guide["neighborhoods"]
-    if neighborhoods:
-        nbh_cols = st.columns(len(neighborhoods))
-        for col, nbh in zip(nbh_cols, neighborhoods):
-            with col, st.container(border=True):
-                st.markdown(f"**{nbh['name']}**")
-                st.caption(nbh["vibe"])
-                st.markdown(f"💵 가격대: {nbh['price_level']}")
-                st.markdown("**이런 분께**")
-                for g in nbh["good_for"]:
-                    st.markdown(f"- {g}")
 
-    st.markdown("### 🧭 큐레이션")
+    cols = st.columns(len(neighborhoods))
+    for col, nbh in zip(cols, neighborhoods):
+        with col, st.container(border=True):
+            st.subheader(nbh["name"])
+            st.caption(nbh["vibe"])
+
+            price = nbh.get("price_level", "")
+            if price:
+                st.caption(f"가격대 · {price}")
+
+            tags = nbh.get("good_for", [])
+            if tags:
+                st.caption("이런 분께")
+                st.write("  ·  ".join(tags))
+
+
+def render_curation(guide):
+    st.subheader("🧭 큐레이션")
+    st.caption("각 장소를 클릭하면 방문 팁이 펼쳐져요.")
+
     tab_food, tab_spot, tab_hidden = st.tabs(["🍜 맛집", "📍 관광지", "💎 숨은 명소"])
 
     with tab_food:
@@ -227,20 +299,51 @@ def render_guide(entry):
         for p in guide["hidden_gems"]:
             render_place_card(p)
 
+
+def render_itinerary(guide):
     itinerary = guide.get("sample_itinerary", [])
-    if itinerary:
-        st.markdown("### 🗓️ 참고용 샘플 일정")
-        st.caption(
-            "실제 일정이 아니라 '이렇게 보낼 수도 있어요'라는 감을 드리기 위한 예시예요. "
-            "원하는 대로 자유롭게 바꿔 보세요."
-        )
-        day_labels = [f"Day {d['day']} · {d['theme']}" for d in itinerary]
-        day_tabs = st.tabs(day_labels)
-        for tab, day in zip(day_tabs, itinerary):
-            with tab:
-                st.markdown(f"**🌅 오전**  \n{day['morning']}")
-                st.markdown(f"**☀️ 오후**  \n{day['afternoon']}")
-                st.markdown(f"**🌙 저녁**  \n{day['evening']}")
+    if not itinerary:
+        return
+
+    st.subheader("🗓️ 참고용 샘플 일정")
+    st.caption(
+        "실제 일정이 아니라 '이렇게 보낼 수도 있어요'라는 감을 드리기 위한 예시예요. "
+        "원하는 대로 자유롭게 바꿔 보세요."
+    )
+
+    rows = [
+        {
+            "일자": f"Day {d['day']}",
+            "🎯 테마": d["theme"],
+            "🌅 오전": d["morning"],
+            "☀️ 오후": d["afternoon"],
+            "🌙 저녁": d["evening"],
+        }
+        for d in itinerary
+    ]
+
+    st.dataframe(rows, hide_index=True, use_container_width=True)
+
+
+def render_guide(entry):
+    guide = entry["guide"]
+
+    st.divider()
+    st.subheader(f"🌍 {entry['destination']} 여행 가이드")
+    st.write(guide["destination_summary"])
+    st.caption(f"📅 추천 시즌: {guide['best_season']}")
+
+    render_summary_metrics(entry, guide)
+
+    col_w, col_b = st.columns(2)
+    with col_w:
+        render_weather_card(entry, guide["weather"])
+    with col_b:
+        render_budget_card(guide["budget"])
+
+    render_neighborhoods(guide["neighborhoods"])
+    render_curation(guide)
+    render_itinerary(guide)
 
     st.caption("⚠️ AI가 생성한 정보는 참고용이에요. 영업시간·가격은 방문 전에 꼭 확인해 주세요.")
 
@@ -253,7 +356,7 @@ st.caption(
 )
 
 with st.sidebar:
-    st.markdown("### 🗂️ 이전에 만든 가이드")
+    st.subheader("🗂️ 이전에 만든 가이드")
     if not data:
         st.caption("아직 생성한 가이드가 없어요.")
     else:
