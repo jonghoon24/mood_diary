@@ -5,10 +5,11 @@ from dotenv import load_dotenv
 from openai import OpenAI
 from pydantic import BaseModel
 
+
 _ = load_dotenv()
 
-DEFAULT_MODEL = "gpt-5.4-mini"
-DATA_FILENAME = "data.json"
+MODEL = "gpt-5.4-mini"
+DATA_FILENAME = "diary_data.json"
 
 client = OpenAI()
 
@@ -57,7 +58,7 @@ def analyze_diary(content):
       - 적당한 이모지를 섞어 친근하게 작성합니다.
     """
     response = client.responses.parse(
-        model=DEFAULT_MODEL,
+        model=MODEL,
         input=prompt,
         text_format=DiaryAnalysis,
     )
