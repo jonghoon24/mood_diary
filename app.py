@@ -96,7 +96,7 @@ content = st.text_area(
 )
 clicked = st.button("오늘의 감정 알아보기")
 
-if clicked:
+if clicked and content:
     analyzed = analyze_diary(content)
     today_data = {
         "date": date_str,
